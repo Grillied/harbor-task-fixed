@@ -1,0 +1,11 @@
+{
+    "task": {
+        "path": "log-report"
+    },
+    "trial_name": "log-report__DotMert",
+    "trials_dir": "jobs\\2026-07-14__21-28-09",
+    "agent": {
+        "name": "nop"
+    },
+    "job_id": "582cc063-b8b8-436e-8077-536c11b035ce"
+}

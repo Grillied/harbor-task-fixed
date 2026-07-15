@@ -1,0 +1,87 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.12, pytest-8.4.1, pluggy-1.6.0
+rootdir: /tests
+plugins: json-ctrf-0.3.5
+collected 4 items
+
+../tests/test_outputs.py FFFF                                            [100%]
+
+=================================== FAILURES ===================================
+________________________ test_criterion_1_report_schema ________________________
+
+    def test_criterion_1_report_schema() -> None:
+        """Success criterion 1: the report is a JSON object with exactly the required keys."""
+>       report = load_report()
+                 ^^^^^^^^^^^^^
+
+/tests/test_outputs.py:18: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+    def load_report() -> dict:
+>       assert REPORT_PATH.is_file(), "/app/report.json was not created"
+E       AssertionError: /app/report.json was not created
+E       assert False
+E        +  where False = is_file()
+E        +    where is_file = PosixPath('/app/report.json').is_file
+
+/tests/test_outputs.py:8: AssertionError
+_______________________ test_criterion_2_total_requests ________________________
+
+    def test_criterion_2_total_requests() -> None:
+        """Success criterion 2: total_requests is the count of non-empty log records."""
+>       report = load_report()
+                 ^^^^^^^^^^^^^
+
+/tests/test_outputs.py:25: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+    def load_report() -> dict:
+>       assert REPORT_PATH.is_file(), "/app/report.json was not created"
+E       AssertionError: /app/report.json was not created
+E       assert False
+E        +  where False = is_file()
+E        +    where is_file = PosixPath('/app/report.json').is_file
+
+/tests/test_outputs.py:8: AssertionError
+_________________________ test_criterion_3_unique_ips __________________________
+
+    def test_criterion_3_unique_ips() -> None:
+        """Success criterion 3: unique_ips is the count of distinct client IP addresses."""
+>       report = load_report()
+                 ^^^^^^^^^^^^^
+
+/tests/test_outputs.py:32: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+    def load_report() -> dict:
+>       assert REPORT_PATH.is_file(), "/app/report.json was not created"
+E       AssertionError: /app/report.json was not created
+E       assert False
+E        +  where False = is_file()
+E        +    where is_file = PosixPath('/app/report.json').is_file
+
+/tests/test_outputs.py:8: AssertionError
+__________________________ test_criterion_4_top_path ___________________________
+
+    def test_criterion_4_top_path() -> None:
+        """Success criterion 4: top_path is the most frequently requested path."""
+>       report = load_report()
+                 ^^^^^^^^^^^^^
+
+/tests/test_outputs.py:39: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+    def load_report() -> dict:
+>       assert REPORT_PATH.is_file(), "/app/report.json was not created"
+E       AssertionError: /app/report.json was not created
+E       assert False
+E        +  where False = is_file()
+E        +    where is_file = PosixPath('/app/report.json').is_file
+
+/tests/test_outputs.py:8: AssertionError
+=========================== short test summary info ============================
+FAILED ../tests/test_outputs.py::test_criterion_1_report_schema - AssertionEr...
+FAILED ../tests/test_outputs.py::test_criterion_2_total_requests - AssertionE...
+FAILED ../tests/test_outputs.py::test_criterion_3_unique_ips - AssertionError...
+FAILED ../tests/test_outputs.py::test_criterion_4_top_path - AssertionError: ...
+============================== 4 failed in 0.03s ===============================

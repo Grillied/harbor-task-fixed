@@ -1,0 +1,26 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.12, pytest-8.4.1, pluggy-1.6.0
+rootdir: /tests
+plugins: json-ctrf-0.3.5
+collected 4 items
+
+../tests/test_outputs.py .F..                                            [100%]
+
+=================================== FAILURES ===================================
+_______________________ test_criterion_2_total_requests ________________________
+
+    def test_criterion_2_total_requests() -> None:
+        """Success criterion 2: total_requests is the count of non-empty log records."""
+        report = load_report()
+        assert type(report.get("total_requests")) is int
+>       assert report["total_requests"] == 6
+E       assert 5 == 6
+
+/tests/test_outputs.py:27: AssertionError
+==================================== PASSES ====================================
+=========================== short test summary info ============================
+PASSED ../tests/test_outputs.py::test_criterion_1_report_schema
+PASSED ../tests/test_outputs.py::test_criterion_3_unique_ips
+PASSED ../tests/test_outputs.py::test_criterion_4_top_path
+FAILED ../tests/test_outputs.py::test_criterion_2_total_requests - assert 5 == 6
+========================= 1 failed, 3 passed in 0.02s ==========================
